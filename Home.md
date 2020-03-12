@@ -31,7 +31,7 @@ VVE beschouwt het alfabetisch eerst voorkomende configuratiebestand als het actu
 De lijst met beschikbare VRI's in VVE wordt bepaald aan de hand van de beschikbare configuratiebestanden.
 
 **KML**
-Voor de export in DPF-formaat (Data Platform Fiets) wordt gebruik gemaakt van een KML bestand met hierin de locaties van de meetpunten/lussen. Dit omdat het verstrekken van gps-coordinaten verplicht is in dit format. Zie [Downloads](https://bitbucket.org/vcdh/vve/downloads/) voor een voorbeeld van een KML bestand. De meetpunten worden hierin ingetekend als lijnen. De richting van de lijn geeft hiermee de heading/bearing aan en het beginpunt van de lijn is de daadwerkelijke locatie van het meetpunt. Als je de DPF-export niet gebruikt, heb je de kml niet nodig.
+Voor de export in DPF-formaat (Data Platform Fiets) wordt gebruik gemaakt van een KML bestand met hierin de locaties van de meetpunten/lussen. Dit omdat het verstrekken van gps-coordinaten verplicht is in dit format. Zie [[Downloads]] voor een voorbeeld van een KML bestand. De meetpunten worden hierin ingetekend als lijnen. De richting van de lijn geeft hiermee de heading/bearing aan en het beginpunt van de lijn is de daadwerkelijke locatie van het meetpunt. Als je de DPF-export niet gebruikt, heb je de kml niet nodig.
 
 ## Algoritmes ##
 * [[Tellen]]
