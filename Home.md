@@ -10,7 +10,7 @@ Lees eerst de [readme](https://github.com/VCDH/vve/blob/master/readme.txt)
 Deze wiki bevat antwoorden op vragen die je anderszins zou kunnen hebben.
 
 De broncode kun je vinden onder [Code](https://github.com/VCDH/vve).
-Onder [Downloads](https://bitbucket.org/vcdh/vve/downloads/) vind je een voorgecomplileerde executable van versie 1.0 zoals deze bij Gemeente Den Haag gebruikt wordt. Deze wordt vooral aangeboden om te zien hoe de applicatie er uit ziet. Om deze exacte versie te gebruiken, moeten V-Log bestanden op exact dezelfde manier zijn opgeslagen zoals bij Den Haag. Als je VVE binnen je eigen organisatie wil gebruiken, is het zinvol om dit te (laten) aanpassen om overweg te kunnen met het eigen V-Log archief
+Onder [[Downloads]] vind je een voorgecomplileerde executable van versie 1.0 zoals deze bij Gemeente Den Haag gebruikt wordt. Deze wordt vooral aangeboden om te zien hoe de applicatie er uit ziet. Om deze exacte versie te gebruiken, moeten V-Log bestanden op exact dezelfde manier zijn opgeslagen zoals bij Den Haag. Als je VVE binnen je eigen organisatie wil gebruiken, is het zinvol om dit te (laten) aanpassen om overweg te kunnen met het eigen V-Log archief
 
 ## Bestandsopslag ##
 **V-Log opslag**
@@ -20,7 +20,7 @@ Met yyyy, MM, dd en HH resp. jaar, maand, dag en uur.
 Dit geeft voor ieder uur een zip-bestand. In een zip-bestand zitten de V-Log bestanden van alle VRI's van het betreffende uur. Deze hebben de volgende bestandsnaam:
 {vrinummer}-yyyy-MM-dd-HH.vlog
 Met {vrinummer} het nummer van de VRI, bij Den Haag de letter K gevolgd door drie cijfers.
-Je kunt wat voorbeelden vinden in de submappen van [2018-09-03 Testdata archief zoekalgoritme](https://bitbucket.org/vcdh/vve/src/default/2018-09-03%20Testdata%20archief%20zoekalgoritme/)
+Je kunt wat voorbeelden vinden in de submappen van [2018-09-03 Testdata archief zoekalgoritme](https://github.com/VCDH/vve/tree/master/2018-09-03%20Testdata%20archief%20zoekalgoritme)
 
 **Configuratiebestanden**
 Zie ook de opmerking onder **V-Log opslag**. De configuratiebestanden van alle VRI's staan bij Den Haag bij elkaar in een map. De bestandsnamen hebben het formaat:
